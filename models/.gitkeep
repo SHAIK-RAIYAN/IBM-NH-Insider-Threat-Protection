@@ -1,0 +1,5 @@
+# This directory will contain your ML model files:
+# - if_model.joblib
+# - scaler.joblib
+# 
+# Place your trained model files here before running the application.
